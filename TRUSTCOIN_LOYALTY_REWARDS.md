@@ -100,7 +100,7 @@ For any reward amount you want to assume:
 - You **claim** your rewards yourself. Nothing is pushed to your wallet automatically.
 - How the Loyalty Vault works will be announced several months before it launches.
 - Rewards are paid **only in TRUST**. Swap, hold or use them however you like — after you claim, they are yours.
-- - **Claim on time.** If you do not claim for **365 days** (counted from the Vault launch, or from your last claim), your unclaimed rewards go to the Charity Hub.
+- **Claim on time.** If you do not claim for **365 days** (counted from the Vault launch, or from your last claim), your unclaimed rewards go to the Charity Hub.
 
 ---
 
