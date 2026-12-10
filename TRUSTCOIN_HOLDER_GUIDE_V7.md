@@ -47,5 +47,5 @@ renounced.
 [Action Flow]
 Buy TRUST → Open Etherscan → Record Data (Hash/Date/Cycle/G-Coeff/Wallet/Amount)
 → Store (Paper + Screenshot) → Hold through cycle 50 → Claim once the
-Loyalty Vault deploys → Claim or check in at least every 3 years.
+Loyalty Vault deploys → Claim your rewards within 365 days.
 ```
