@@ -19,3 +19,4 @@ TRUSTCOIN V7 Mainnet (Ethereum): contracts, emission calendar, G table, tests. S
 Loyalty Vault and Charity Hub are **not deployed yet**. Anyone who gives you an address for them is a scammer.
 
 If words and code ever disagree — trust the code.
+Future modules (2030+): see [FUTURE_MODULES.md](FUTURE_MODULES.md)
